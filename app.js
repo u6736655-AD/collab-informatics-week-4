@@ -156,6 +156,8 @@ function showError(message) {
  
 statusFilter.addEventListener("change", renderPatients);
 
+
+
 loadPatients();
 
  
