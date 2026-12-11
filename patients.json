@@ -1,3 +1,4 @@
+
 {
   "clinic": {
     "name": "Riverside",
@@ -12,9 +13,25 @@
           "phone": "555-0142",
           "preferredLanguage": "Thai"
         },
+        "allergies": ["penicillin", "latex"],
         "observations": [
           { "code": "HR", "value": 118, "unit": "bpm" },
           { "code": "TEMP", "value": 39.1, "unit": "°C" }
+        ]
+      },
+      {
+        "id": "P-102",
+        "status": "stable",
+        "name": "John Smith",
+        "ward": "Ward B",
+        "condition": "Fever",
+        "contact": {
+          "phone": "555-0198",
+          "preferredLanguage": "English"
+        },
+        "allergies": [],
+        "observations": [
+          { "code": "BP", "value": 118, "unit": "mmHg" }
         ]
       }
     ]
