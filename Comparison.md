@@ -32,23 +32,37 @@ JSON does not need &amp; for an ampersand. We can write "Sepsis & dehydration" d
 Inside a JSON string, quotation marks ("), backslashes (\), and control characters such as newlines and tabs must be escaped.
 
 ## 4. Special characters
-
+ 
 In Week 3 you had to write `&amp;` for the ampersand in "Sepsis & dehydration". What does JSON need for the same text? Which characters must be escaped inside a JSON string?
 
-___
+Ans:
 
+JSON does not need &amp; for an ampersand. We can write "Sepsis & dehydration" directly.
+
+Inside a JSON string, quotation marks ("), backslashes (\), and control characters such as newlines and tabs must be escaped.
+ 
+___
+ 
 ## 5. Each student explains one nested value
-
+ 
 Write the full path from the top of `patients.json` to one nested value, and the value it returns. Example: `clinic.patients[0].contact.phone` returns `"555-0142"`. Each student picks a different value.
-
+ 
 | Student | Path | Value |
+
 | --- | --- | --- |
-| ___ | ___ | ___ |
-| ___ | ___ | ___ |
-| ___ | ___ | ___ |
 
+| AD Htoo Thaw | clinic.patients[0].allergies[0] | "penicillin" |
+
+| AD Htoo Thaw | clinic.patients[0].observations[1].value | 39.1 |
+
+| Khant Thu Nay Win | clinic.patients[1].contact.preferredLanguage | "English" |
+ 
 ## 6. Which format would you choose?
-
+ 
 In one or two sentences: when would your team pick JSON, and when would you still pick XML?
+ 
+Ans:Our team would choose JSON for most modern web applications and APIs because it is lightweight, easy to read, and works well with JavaScript. However, we would still choose XML when working with systems that require XML or when structured document markup is important.
 
 ___
+
+ 
