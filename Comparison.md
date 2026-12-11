@@ -1,6 +1,6 @@
 # Week 4: XML vs JSON comparison
 
-Team members: ______________________ , ______________________ , ______________________
+Team members: A D Htoo Thaw ,Khant Thu Naywin
 
 Open `patients.xml` (Week 3 format) and `patients.json` (this week) side by side. Both files describe the same two fictional patients. Replace each `___` with your answer, then commit with the message `Complete XML vs JSON comparison`.
 
@@ -8,27 +8,28 @@ Open `patients.xml` (Week 3 format) and `patients.json` (this week) side by side
 
 How does each format store a patient's `id` and `status`?
 
-- XML: ___
-- JSON: ___
+- XML: Patient id and status are stored as attributes inside the opening <patient> tag.
+- JSON: Patient id and status are stored as key-value pairs (properties) inside each patient object.
 
 ## 2. Lists
 
 How does each format store Amina Noor's list of allergies?
 
-- XML: ___
-- JSON: ___
+- XML:  Allergies are stored inside an <allergies> parent element, with each allergy represented by a separate <allergy> child element.
+- JSON: Allergies are stored as an array, for example ["penicillin", "latex"].
 
 ## 3. Size
 
 Copy the numbers from the **XML vs JSON size** panel on your live site.
 
-- patients.xml: ___ characters
-- patients.json: ___ characters
-- patients.json minified: ___ characters
+- patients.xml: ___ 912 characters
+- patients.json: ___ 919 characters
+- patients.json minified: 565 characters
 
 Why is the indented JSON file larger than the minified version, and which one would a web API usually send?
 
-___
+JSON does not need &amp; for an ampersand. We can write "Sepsis & dehydration" directly.
+Inside a JSON string, quotation marks ("), backslashes (\), and control characters such as newlines and tabs must be escaped.
 
 ## 4. Special characters
 
